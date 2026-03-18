@@ -10,13 +10,13 @@ import com.example.greetingcardapplication.ui.theme.GreetingCardApplicationTheme
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        Log.i("MainActivity", "Starting MainActivity app");
+        Log.i("MainActivity", "Starting MainActivity app")
         enableEdgeToEdge()
         setContent {
             GreetingCardApplicationTheme {
                 AppNavigation()
             }
         }
-        Log.i("MainActivity", "Finishing MainActivity app startup");
+        Log.i("MainActivity", "Finishing MainActivity app startup")
     }
 }
