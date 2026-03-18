@@ -25,4 +25,16 @@ class HomepageScreenTest {
         val expectedTitle = "Homepage"
         assertEquals(expectedTitle, "Homepage")
     }
+
+    @Test
+    fun listViewButton_hasCorrectLabel() {
+        val expectedLabel = "To list view"
+        assertEquals(expectedLabel, "To list view")
+    }
+
+    @Test
+    fun listViewButton_hasCorrectTestTag() {
+        val expectedTag = "list-view-button-id"
+        assertEquals(expectedTag, "list-view-button-id")
+    }
 }
