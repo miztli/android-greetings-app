@@ -9,6 +9,11 @@ import androidx.navigation.compose.rememberNavController
 fun AppNavigation() {
     val navController = rememberNavController()
     NavHost(navController = navController, startDestination = "homepage") {
-        composable("homepage") { HomepageScreen() }
+        composable("homepage") {
+            HomepageScreen(onNavigateToList = { navController.navigate("item_list") })
+        }
+        composable("item_list") {
+            ItemListScreen(onNavigateBack = { navController.popBackStack() })
+        }
     }
 }

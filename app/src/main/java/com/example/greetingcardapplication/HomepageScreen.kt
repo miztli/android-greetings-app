@@ -22,7 +22,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 
 @Composable
-fun HomepageScreen() {
+fun HomepageScreen(onNavigateToList: () -> Unit = {}) {
     Column(
         modifier = Modifier
             .fillMaxSize()
@@ -37,7 +37,7 @@ fun HomepageScreen() {
         )
         Spacer(modifier = Modifier.height(36.dp))
         Button(
-            onClick = { /* navigate to list view — wired in future REQ */ },
+            onClick = onNavigateToList,
             modifier = Modifier.semantics { testTag = "list-view-button-id" },
             colors = ButtonDefaults.buttonColors(containerColor = Color.Gray)
         ) {
